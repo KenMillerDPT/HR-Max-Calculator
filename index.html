@@ -109,10 +109,14 @@ td.num { font-variant-numeric: tabular-nums; }
 .warn { margin-top: 12px; font-size: 14px; padding: 10px 12px; border-radius: 6px; background: var(--accent-soft); border-left: 4px solid var(--accent); }
 .warn[hidden] { display: none; }
 .err { color: var(--accent); font-size: 14px; margin-top: 6px; min-height: 1.2em; }
+  .backlink { display:inline-flex; align-items:center; min-height:44px; font-weight:700; font-size:15px; text-decoration:none; color:var(--accent); }
+  .backlink:hover { text-decoration:underline; }
+  @media print { .backlink { display:none; } }
 </style>
 </head>
 <body>
 <main>
+  <a class="backlink" href="https://kenmillerdpt.github.io/KenMillerDPT/">&larr; All clinical tools</a>
   <h1>Heart rate and blood pressure calculators</h1>
   <p class="byline"><strong>Kenneth L. Miller, PT, DPT, PhD, FNAP</strong><br>Associate Professor, Department of Rehabilitation Sciences, Division of Physical Therapy, MUSC College of Health Professions</p>
 
